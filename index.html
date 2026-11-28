@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité - Knotic Pro</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --primary-hover: #1d4ed8;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-color: #334155;
+            --heading-color: #0f172a;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.7;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            padding: 48px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 24px;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+            margin-bottom: 16px;
+            border-radius: 16px;
+        }
+
+        h1 {
+            color: var(--heading-color);
+            font-size: 2rem;
+            margin: 0 0 8px 0;
+        }
+
+        .update-date {
+            color: #64748b;
+            font-size: 0.95rem;
+        }
+
+        h2 {
+            color: var(--heading-color);
+            font-size: 1.25rem;
+            margin-top: 32px;
+            margin-bottom: 12px;
+        }
+
+        p {
+            margin-bottom: 16px;
+        }
+
+        ul {
+            margin-bottom: 16px;
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .contact-box {
+            background-color: #eff6ff;
+            border-left: 4px solid var(--primary-color);
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin-top: 32px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border-color);
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                padding: 24px;
+            }
+            body {
+                padding: 16px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="logo.png" alt="Logo Knotic Pro" class="logo">
+            <h1>Politique de Confidentialité</h1>
+            <div class="update-date">Dernière mise à jour : 28 novembre 2026</div>
+        </div>
+
+        <p>Bienvenue sur <strong>Knotic Pro</strong>. La protection de vos données personnelles et professionnelles est notre priorité absolue. Cette politique de confidentialité explique comment notre application mobile et nos services associés collectent, utilisent et protègent vos informations.</p>
+
+        <h2>1. Informations que nous collectons</h2>
+        <p>Dans le cadre de l'utilisation de Knotic Pro pour la gestion de vos routeurs et de vos accès réseau (tickets Wi-Fi), nous pouvons être amenés à collecter les types d'informations suivants :</p>
+        <ul>
+            <li><strong>Informations de compte :</strong> Identifiants de connexion et données d'entreprise nécessaires à l'authentification sécurisée sur notre plateforme.</li>
+            <li><strong>Données de configuration et de gestion :</strong> Informations relatives à vos routeurs, aux profils de connexion et à la génération de tickets Wi-Fi.</li>
+            <li><strong>Données techniques de l'appareil :</strong> Informations de diagnostic, journaux d'activité (activity logs) et états de connexion pour assurer la stabilité du service.</li>
+        </ul>
+
+        <h2>2. Utilisation des données</h2>
+        <p>Les informations collectées sont utilisées exclusivement pour :</p>
+        <ul>
+            <li>Fournir, maintenir et améliorer nos services de gestion réseau et de billetterie.</li>
+            <li>Authentifier votre accès et sécuriser vos transactions et sessions.</li>
+            <li>Vous envoyer des notifications importantes relatives à vos stocks de tickets ou à l'état de vos abonnements.</li>
+        </ul>
+
+        <h2>3. Partage et sécurité des données</h2>
+        <p>Vos données sont stockées sur des serveurs hautement sécurisés et protégés par des protocoles cryptographiques stricts (SSL/TLS). <strong>Nous ne vendons, n'échangeons ni ne louons vos données personnelles ou professionnelles à des tiers.</strong></p>
+
+        <h2>4. Vos droits</h2>
+        <p>Vous conservez un contrôle total sur vos données. Vous pouvez à tout moment demander la modification ou la suppression de vos informations en contactant notre support technique.</p>
+
+        <div class="contact-box">
+            <h2>5. Contactez-nous</h2>
+            <p style="margin-bottom: 0;">Pour toute question concernant cette politique de confidentialité ou l'utilisation de vos données dans Knotic Pro, vous pouvez nous joindre à l'adresse suivante :<br><strong>knotic@outlook.fr</strong></p>
+        </div>
+
+        <div class="footer">
+            <p>&copy; <span id="current-year"></span> Knotic Pro. Tous droits réservés.</p>
+        </div>
+    </div>
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
